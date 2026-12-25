@@ -10,15 +10,15 @@
     "preview": "vite preview"
   },
   "devDependencies": {
-    "@types/papaparse": "^5.5.2",
+    "@types/papaparse": "^5.5.3",
     "typescript": "~6.0.2",
-    "vite": "^8.1.7"
+    "vite": "^8.4.5"
   },
   "dependencies": {
     "7z-wasm": "^1.2.0",
     "i18next": "^26.3.4",
-    "i18next-browser-languagedetector": "^8.2.1",
-    "papaparse": "^5.7.1",
-    "uikit": "^3.25.15"
+    "i18next-browser-languagedetector": "^8.3.2",
+    "papaparse": "^5.7.2",
+    "uikit": "^3.25.34"
   }
 }
