@@ -7,7 +7,8 @@
     "dev": "vite",
     "build:wasm": "cd .. && wasm-pack build --target web --out-dir web/public/wasm --out-name quiz_grid_optimizer --no-default-features --features wasm",
     "build": "tsc && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "node --test"
   },
   "devDependencies": {
     "@types/papaparse": "^5.5.3",
